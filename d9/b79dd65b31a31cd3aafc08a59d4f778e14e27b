@@ -1,0 +1,37 @@
+.github/ISSUE_TEMPLATE/DOCUMENTATION.md
+  s_617f98cfafccd6::t_98c4a712f7df3b 1-16
+.github/ISSUE_TEMPLATE/ENHANCEMENT.md
+  s_617f98cfafccd6::t_98c4a712f7df3b 1-26
+.github/PULL_REQUEST_TEMPLATE.md
+  s_617f98cfafccd6::t_98c4a712f7df3b 1-42
+  s_617f98cfafccd6::t_0e0e62bc53ed95 43
+.github/ISSUE_TEMPLATE/UMBRELLA.md
+  s_617f98cfafccd6::t_98c4a712f7df3b 1-17
+.github/ISSUE_TEMPLATE/CLEANUP.md
+  s_617f98cfafccd6::t_98c4a712f7df3b 1-16
+.github/ISSUE_TEMPLATE/FLAKE.md
+  s_617f98cfafccd6::t_98c4a712f7df3b 1-29
+.github/ISSUE_TEMPLATE/BUG_REPORT.md
+  s_617f98cfafccd6::t_98c4a712f7df3b 1-34
+  s_617f98cfafccd6::t_224122bb8cbc6c 35
+.github/ISSUE_TEMPLATE/SUPPORT.md
+  s_617f98cfafccd6::t_98c4a712f7df3b 1-18
+.github/ISSUE_TEMPLATE/INVESTIGATE.md
+  s_617f98cfafccd6::t_98c4a712f7df3b 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d9b79dd65b31a31cd3aafc08a59d4f778e14e27b",
+  "prompts": {},
+  "sessions": {
+    "s_617f98cfafccd6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b6186b04-497f-4264-b906-fa5ca5670eea",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mykhailo Bobrovskyi <mikhail.bobrovsky@gmail.com>"
+    }
+  }
+}
