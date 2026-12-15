@@ -1,0 +1,92 @@
+tools/importer/pod/check_test.go
+  s_8981557710508a::t_cd6b32e8c4a6a6 1-381
+tools/importer/pod/check.go
+  s_8981557710508a::t_abe3a17c6f8c55 1-236
+test/integration/importer/importer_rbac_test.go
+  s_8981557710508a::t_58421c8e0db3f8 1-180
+go.mod
+  s_8981557710508a::t_b09a6ca03641fa 1-145
+test/integration/importer/importer_test.go
+  s_8981557710508a::t_9f02c038068036 1-207
+tools/importer/pod/errors.go
+  s_8981557710508a::t_ed62a102319d65 1-74
+tools/importer/cache/cache_test.go
+  s_8981557710508a::t_b29870b58579cb 1-151
+tools/importer/mapping/mapping.go
+  s_8981557710508a::t_85fd887d335f90 1-106
+.dockerignore
+  s_8981557710508a::t_b83c3d44927acb 1-8
+test/integration/importer/suite_test.go
+  s_8981557710508a::t_cf544204b27f92 1-117
+hack/tools/go.sum
+  s_8981557710508a::t_735fc5064a0bbf 1-140
+hack/images/distroless/Dockerfile
+  s_8981557710508a::t_961b051fff6112 1
+hack/images/golang/Dockerfile
+  s_8981557710508a::t_576758d8532005 1
+tools/importer/pod/import.go
+  s_8981557710508a::t_c80e5ffda33147 1-266
+tools/importer/run-in-cluster/mapping.yaml
+  s_8981557710508a::t_22b556dd49de50 1-5
+tools/importer/main.go
+  s_8981557710508a::t_597d5fea450a42 1-230
+Makefile
+  s_8981557710508a::t_853e24a20a163f 15-17,19,23,34-35,37-65,67,78-123,142-170
+  s_cd4dcb99f169d5::t_3902b82ce7800e 66
+tools/importer/mapping/mapping_test.go
+  s_8981557710508a::t_eb96f827390caa 1-195
+tools/importer/pod/process.go
+  s_8981557710508a::t_59cf13ea1a916d 1-132
+tools/importer/main_test.go
+  s_8981557710508a::t_5728afddd5229c 1-40
+cloudbuild.yaml
+  s_8981557710508a::t_f6f90ac4c1f0fa 12
+.gitignore
+  s_8981557710508a::t_72d20345bb362c 1-11
+.github/dependabot.yml
+  s_8981557710508a::t_89e890ddfcd9a9 4-25,30-31
+tools/importer/run-in-cluster/importer.yaml
+  s_8981557710508a::t_12a0eafe2eba30 1-25
+tools/importer/run-in-cluster/kustomization.yaml
+  s_8981557710508a::t_2b82702c784c70 1-20
+tools/importer/README.md
+  s_8981557710508a::t_5ff7f5cc28df3b 1-232
+tools/importer/pod/import_test.go
+  s_8981557710508a::t_46452586c37b06 1-691
+tools/importer/Dockerfile
+  s_8981557710508a::t_b61085f2b27c56 1-24
+go.sum
+  s_8981557710508a::t_515900beba1400 1-384
+tools/importer/pod/process_test.go
+  s_8981557710508a::t_690f53fd3ba37a 1-92
+tools/importer/cache/cache.go
+  s_8981557710508a::t_4ed054e2a135f3 1-201
+hack/tools/go.mod
+  s_8981557710508a::t_e6f6885dd56ee9 1-49
+tools/importer/run-in-cluster/deps.yaml
+  s_8981557710508a::t_15d62c557cdc4d 1-113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "04fe938abd9444747e9c0512b0956a1a86130e49",
+  "prompts": {},
+  "sessions": {
+    "s_8981557710508a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6cafbb48-3967-43b8-9da7-d177fa5ffbdf",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mykhailo Bobrovskyi <mikhail.bobrovsky@gmail.com>"
+    },
+    "s_cd4dcb99f169d5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "22fa9160-e7d2-4cbb-8930-cd87981f0d7c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
