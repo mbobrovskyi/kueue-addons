@@ -1,0 +1,21 @@
+OWNERS
+  s_0027df92d602ea::t_7c55f4f53f7478 4
+OWNERS_ALIASES
+  s_0027df92d602ea::t_309677b5484997 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5d4230285eb0690ab9a98ea87e979258ef6311e0",
+  "prompts": {},
+  "sessions": {
+    "s_0027df92d602ea": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f25bb7a3-a113-4629-a6d8-1ccdb17df99e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mykhailo Bobrovskyi <mikhail.bobrovsky@gmail.com>"
+    }
+  }
+}
