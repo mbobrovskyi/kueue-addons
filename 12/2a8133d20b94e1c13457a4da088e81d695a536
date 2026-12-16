@@ -1,0 +1,47 @@
+hack/releasing/authorize_release_actor_test.py
+  s_0027df92d602ea::t_c7c72d12109919 1-158
+hack/releasing/set_release_note.py
+  s_0027df92d602ea::t_c7c72d12109919 1-449
+hack/testing/shellcheck/verify.sh
+  s_0027df92d602ea::t_c7c72d12109919 1-73
+hack/testing/shellcheck/Dockerfile
+  s_0027df92d602ea::t_c7c72d12109919 1
+hack/testing/retry.sh
+  s_0027df92d602ea::t_c7c72d12109919 1-167
+.github/actions/authorize-release-actor/action.yml
+  s_0027df92d602ea::t_c7c72d12109919 1-72
+hack/releasing/authorize_release_actor.py
+  s_0027df92d602ea::t_c7c72d12109919 1-72
+.github/workflows/set-release-note.yml
+  s_0027df92d602ea::t_c7c72d12109919 1-56,58-125
+  s_0027df92d602ea::t_592455756fa944 57
+Makefile
+  s_0027df92d602ea::t_572f77dc770013 113,137-154
+  s_0027df92d602ea::t_ef06ff76355657 155
+.shellcheckrc
+  s_0027df92d602ea::t_c7c72d12109919 1-7
+hack/releasing/requirements.txt
+  s_0027df92d602ea::t_c7c72d12109919 1-91
+hack/releasing/set_release_note_test.py
+  s_0027df92d602ea::t_c7c72d12109919 1-515
+.github/dependabot.yml
+  s_0027df92d602ea::t_572f77dc770013 4-14,37-54,61
+.gitignore
+  s_0027df92d602ea::t_69117580d19fee 12-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "122a8133d20b94e1c13457a4da088e81d695a536",
+  "prompts": {},
+  "sessions": {
+    "s_0027df92d602ea": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f25bb7a3-a113-4629-a6d8-1ccdb17df99e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mykhailo Bobrovskyi <mikhail.bobrovsky@gmail.com>"
+    }
+  }
+}
