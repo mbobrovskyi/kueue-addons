@@ -1,0 +1,27 @@
+.github/workflows/set-release-note.yml
+  s_0027df92d602ea::t_22b0b57c4db1f8 57
+OWNERS_ALIASES
+  s_0027df92d602ea::t_22b0b57c4db1f8 10-11
+OWNERS
+  s_0027df92d602ea::t_22b0b57c4db1f8 3-31
+CHANGELOG/OWNERS
+  s_0027df92d602ea::t_5282dc34cec729 1-4
+hack/releasing/OWNERS
+  s_0027df92d602ea::t_7fd3c1a4c506aa 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f459b6c1b1c106a0352145dd60a7ee02dd19d6d7",
+  "prompts": {},
+  "sessions": {
+    "s_0027df92d602ea": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f25bb7a3-a113-4629-a6d8-1ccdb17df99e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
