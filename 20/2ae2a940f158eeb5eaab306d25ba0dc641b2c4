@@ -1,7 +1,15 @@
 hack/releasing/OWNERS
   s_0027df92d602ea::t_ce376212746465 1-4
+  s_0027df92d602ea::t_7fd3c1a4c506aa 1-4
 CHANGELOG/OWNERS
   s_0027df92d602ea::t_ce376212746465 1-4
+  s_0027df92d602ea::t_5282dc34cec729 1-4
+.github/workflows/set-release-note.yml
+  s_0027df92d602ea::t_22b0b57c4db1f8 57
+OWNERS_ALIASES
+  s_0027df92d602ea::t_22b0b57c4db1f8 10-11
+OWNERS
+  s_0027df92d602ea::t_22b0b57c4db1f8 3-31
 ---
 {
   "schema_version": "authorship/3.0.0",
