@@ -1,0 +1,21 @@
+hack/releasing/OWNERS
+  s_0027df92d602ea::t_ce376212746465 1-4
+CHANGELOG/OWNERS
+  s_0027df92d602ea::t_ce376212746465 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "202ae2a940f158eeb5eaab306d25ba0dc641b2c4",
+  "prompts": {},
+  "sessions": {
+    "s_0027df92d602ea": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f25bb7a3-a113-4629-a6d8-1ccdb17df99e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mykhailo Bobrovskyi <mikhail.bobrovsky@gmail.com>"
+    }
+  }
+}
