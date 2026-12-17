@@ -1,0 +1,144 @@
+hack/testing/e2e-test.sh
+  s_0027df92d602ea::t_6b93d4b16282e6 69
+  s_0027df92d602ea::t_f636936edaac72 1-16,18-20,22-33,35-68
+  s_0027df92d602ea::t_0480b942638726 17,21,34
+hack/tools/pinversion.go
+  s_0027df92d602ea::t_d2c15536044570 17-18
+  s_0027df92d602ea::t_49d7fa6efe8104 1-16,19-25
+charts/kueue-populator/README.md
+  s_0027df92d602ea::t_4a7572ce0b95cd 1-180,184,186,189-190,194,196,198-200,202,205-212
+  s_0027df92d602ea::t_7a36e7a62110f6 181-183,185,187-188,191-193,195,197,201,203-204
+test/e2e/kueue-populator/suite_test.go
+  s_0027df92d602ea::t_7b4ad05d297307 39,41
+  s_0027df92d602ea::t_cb816f733678cf 1-38,40,42-57
+charts/kueue-populator/Chart.yaml
+  s_0027df92d602ea::t_7c17a105380376 1-13
+charts/kueue-populator/templates/tests/test-populator-resources.yaml
+  s_0027df92d602ea::t_fa6c862da756f8 1-29
+test/e2e/kueue-populator/populator_test.go
+  s_0027df92d602ea::t_cb816f733678cf 1-183
+extensions/kueue-populator/pkg/constants/constants.go
+  s_0027df92d602ea::t_ed85e3d1442b92 1-22
+test/integration/kueue-populator/controller_test.go
+  s_0027df92d602ea::t_ed85e3d1442b92 1-16,18-26,28-360
+  s_0027df92d602ea::t_fe99b9513ebac6 17
+  s_0027df92d602ea::t_5e13e48149b327 27
+hack/testing/verify-helm-lifecycle-kueue-populator.sh
+  s_0027df92d602ea::t_5a7425470a4a96 25-27,31
+  s_0027df92d602ea::t_4a7572ce0b95cd 34
+  s_0027df92d602ea::t_ad05fd50d7fe9a 54-56
+  s_0027df92d602ea::t_c13c1ecee2ca9c 1-24,28-30,32-33,35-53,57-86
+charts/kueue-populator/templates/_helpers.tpl
+  s_0027df92d602ea::t_5c82f98c2efb91 1-22
+hack/testing/e2e-common.sh
+  s_0027df92d602ea::t_aaa02deaba15b3 30
+  s_0027df92d602ea::t_6ba606c9f4d9cc 1-29,31-132
+charts/kueue-populator/templates/manager.yaml
+  s_0027df92d602ea::t_aee1761932c6b9 1-177
+extensions/kueue-populator/config/rbac/service_account.yaml
+  s_0027df92d602ea::t_ed85e3d1442b92 1-4
+extensions/kueue-populator/main.go
+  s_0027df92d602ea::t_5e13e48149b327 34
+  s_0027df92d602ea::t_ed85e3d1442b92 1-33,35-119
+test/integration/kueue-populator/suite_test.go
+  s_0027df92d602ea::t_5e13e48149b327 31,57
+  s_0027df92d602ea::t_fe99b9513ebac6 17
+  s_0027df92d602ea::t_ed85e3d1442b92 1-16,18-30,32-48,50,52-56,58-117
+  s_0027df92d602ea::t_7b4ad05d297307 49,51
+extensions/kueue-populator/config/manager/manager.yaml
+  s_0027df92d602ea::t_ed85e3d1442b92 1-59
+charts/kueue-populator/tests/fixtures/manager-config-base.yaml
+  s_0027df92d602ea::t_1f02bf9fe46ac9 1-7
+extensions/kueue-populator/config/rbac/role.yaml
+  s_0027df92d602ea::t_ed85e3d1442b92 1-39
+hack/testing/kind-cluster.yaml
+  s_0027df92d602ea::t_cb816f733678cf 1-73
+cloudbuild.yaml
+  s_0027df92d602ea::t_4c2786bbc98d65 13
+.gitignore
+  s_0027df92d602ea::t_4ac55ac5d92a1f 15-17
+charts/kueue-populator/tests/manager_config_precedence_test.yaml
+  s_0027df92d602ea::t_744d0d85ff4a5e 1-547
+charts/kueue-populator/values.yaml
+  s_0027df92d602ea::t_0fc8506ac377c9 1-62
+extensions/kueue-populator/README.md
+  s_0027df92d602ea::t_4a7572ce0b95cd 50
+  s_0027df92d602ea::t_ed85e3d1442b92 1-10,12-13,15-16,18,20-21,23-49,51-58,60-61,63-95,97-103,105-106,108-111,113,117
+  s_0027df92d602ea::t_72e0f360a535a3 11,14,17,19,22,59,62,96,104,107
+  s_0027df92d602ea::t_2e8a61d7deb463 112,114-116,118-120
+charts/kueue-populator/tests/setup_hook_test.yaml
+  s_0027df92d602ea::t_8f9e4c7198e439 1-40
+charts/kueue-populator/tests/fixtures/manager-config-remove-label.yaml
+  s_0027df92d602ea::t_a83965b4e4a064 1-6
+hack/tools/go.mod
+  s_0027df92d602ea::t_327f3c84c23480 313
+  s_0027df92d602ea::t_9889e9d2df3b32 305-306
+  s_0027df92d602ea::t_a312cd702f4e6f 288,316-323,327
+  s_0027df92d602ea::t_5e1b6c73c8b961 324
+  s_0027df92d602ea::t_f0074fa3871857 8,10-11,15-18,23,27,38,42-43,45-47,50,58,74,85-87,89,92,95-97,99-101,105,107,112,117-120,131,147,151,157,163-164,168-169,176-177,186-187,197,200,202,204-207,211,216,218-219,222-228,236-237,247,253,264-265,274-275,289-291,294,297-298,301,303,314,325,328,331-332,334-336,341-343
+charts/kueue-populator/.helmignore
+  s_0027df92d602ea::t_324e853396dceb 1-25
+charts/kueue-populator/templates/tests/test-kueue-status.yaml
+  s_0027df92d602ea::t_0de18b2961a4a0 1-23
+.github/dependabot.yml
+  s_0027df92d602ea::t_4c2786bbc98d65 59
+extensions/kueue-populator/pkg/config/config.go
+  s_0027df92d602ea::t_ed85e3d1442b92 1-119
+extensions/kueue-populator/config/kustomization.yaml
+  s_0027df92d602ea::t_ed85e3d1442b92 1-13
+extensions/kueue-populator/pkg/controller/controller_test.go
+  s_0027df92d602ea::t_ed85e3d1442b92 1-40,42-727
+  s_0027df92d602ea::t_5e13e48149b327 41
+charts/kueue-populator/templates/setup-hook.yaml
+  s_0027df92d602ea::t_04260e8032a39d 1-164
+extensions/kueue-populator/Dockerfile
+  s_0027df92d602ea::t_ed85e3d1442b92 1-7,13-15,17-19,21-23
+  s_0027df92d602ea::t_4c2786bbc98d65 8-12,16,20
+extensions/kueue-populator/pkg/controller/controller.go
+  s_0027df92d602ea::t_ed85e3d1442b92 1-38,40-264
+  s_0027df92d602ea::t_5e13e48149b327 39
+extensions/kueue-populator/config/rbac/role_binding.yaml
+  s_0027df92d602ea::t_ed85e3d1442b92 1-12
+charts/kueue-populator/tests/manager_config_test.yaml
+  s_0027df92d602ea::t_97ddffb651adc9 1-231
+README.md
+  s_0027df92d602ea::t_55a9ce04d7c8e3 37-38
+  s_0027df92d602ea::t_8ddcef5947eb38 23,28,44,50-51,60,67
+Makefile
+  s_0027df92d602ea::t_778de2ff169291 68-71,138,162-182,227-238,338-345
+  s_0027df92d602ea::t_5a7425470a4a96 88,376-378
+  s_0027df92d602ea::t_4c2786bbc98d65 37,287,336-337,346-372
+  s_0027df92d602ea::t_05fd959eff1984 83-84,87
+  s_0027df92d602ea::t_34f8cead99318e 239
+  s_0027df92d602ea::t_aaa02deaba15b3 85
+  s_0027df92d602ea::t_5368a320a59f6c 63-67,86,89,116,126-128,240-277,373-375,381
+  s_0027df92d602ea::t_f636936edaac72 379-380
+hack/tools/go.sum
+  s_0027df92d602ea::t_f92988582c1bb9 5-8,15-16,23-24,29-30,41-42,47-48,51-54,57-62,67-68,87-90,107-108,121-122,125-126,147-153,155-156,159-160,169-170,173-178,183-194,197-202,207-208,211-218,221-222,235-238,241-242,249-263,266-267,293-294,328-331,342-345,348-351,364-367,375-377,382-383,386-390,397-398,401,411-412,424-427,444-448,471-472,475-478,483-486,489-490,493-496,498,501-502,509-510,519-524,527,530-533,545-547,550-563,576-581,586-588,606,609-610,621-622,638-639,645-646,648-650,661-664,689-698,707-708,730-775,778-781,791-794,807,819-820,831,840,845,852-853,862-863,883-888,893-894,897,902-903,909,913-916,919-938,941-944,949-954,957-958,961-962,973-976
+charts/kueue-populator/templates/tests/test-rbac.yaml
+  s_0027df92d602ea::t_01f0f19822d5f4 1-30
+extensions/kueue-populator/pkg/config/config_test.go
+  s_0027df92d602ea::t_ed85e3d1442b92 1-74
+extensions/kueue-populator/config/manager/controller_config_map.yaml
+  s_0027df92d602ea::t_ed85e3d1442b92 1-12
+charts/kueue-populator/values.schema.json
+  s_0027df92d602ea::t_c71d9fbd354ef8 1-27
+charts/kueue-populator/tests/manager_test.yaml
+  s_0027df92d602ea::t_79da57c96257c2 1-257
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "272996a38c20f357d643582da9d3967d6d0ba910",
+  "prompts": {},
+  "sessions": {
+    "s_0027df92d602ea": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f25bb7a3-a113-4629-a6d8-1ccdb17df99e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
