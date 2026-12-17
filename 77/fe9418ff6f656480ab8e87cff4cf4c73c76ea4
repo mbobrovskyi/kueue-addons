@@ -1,0 +1,38 @@
+test/helm/go.mod
+  s_0027df92d602ea::t_c7c96df13373e1 1-132
+.github/dependabot.yml
+  s_0027df92d602ea::t_b250c1278af33c 20
+test/helm/harness_test.go
+  s_0027df92d602ea::t_6d092a7dca927c 227
+  s_0027df92d602ea::t_c7c96df13373e1 1-45,48-50,55-226,228-316
+  s_0027df92d602ea::t_29568ffbae13a8 46-47,51-54
+test/helm/README.md
+  s_0027df92d602ea::t_c2e43065ff8282 1-35
+test/helm/ruleguard.go
+  s_0027df92d602ea::t_c7c96df13373e1 1-25
+test/helm/populator_test.go
+  s_0027df92d602ea::t_c7c96df13373e1 1-79
+test/helm/go.sum
+  s_0027df92d602ea::t_e6fb4ca49a4777 1-423
+test/helm/image_test.go
+  s_0027df92d602ea::t_cb8a078cc1bfeb 1-25,29-58,60-67,69-75,77-80
+  s_0027df92d602ea::t_fa6086e01da673 26-28,59,68,76
+Makefile
+  s_0027df92d602ea::t_b250c1278af33c 70,148-149,162,170-175,186,188,193,244-249,259,275
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "77fe9418ff6f656480ab8e87cff4cf4c73c76ea4",
+  "prompts": {},
+  "sessions": {
+    "s_0027df92d602ea": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f25bb7a3-a113-4629-a6d8-1ccdb17df99e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
