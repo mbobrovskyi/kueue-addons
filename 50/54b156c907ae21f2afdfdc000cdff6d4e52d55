@@ -1,0 +1,34 @@
+hack/tools/go.mod
+  s_0027df92d602ea::t_210dc4755ea492 7,52-53,56,62-63,100,104,121,142-143,173,179,203,213,297-298,310-311,314,317-319
+.github/ISSUE_TEMPLATE/NEW_RELEASE.md
+  s_0027df92d602ea::t_48dbdccfda9e74 1-57
+Makefile
+  s_0027df92d602ea::t_a161bcfbf06fef 32-34,39,76,239-242,301-332
+  s_0027df92d602ea::t_d82b648b3afcca 333
+.gitignore
+  s_0027df92d602ea::t_a161bcfbf06fef 5-6
+cloudbuild.yaml
+  s_0027df92d602ea::t_a161bcfbf06fef 14
+RELEASE.md
+  s_0027df92d602ea::t_66c2717c261929 1,3,5-45
+hack/helm-chart-package.sh
+  s_0027df92d602ea::t_16e8f54b4c0767 1-94
+hack/tools/go.sum
+  s_0027df92d602ea::t_a9e17bad012484 69-72,79-82,95-98,185-186,205-206,251-252,286-287,315-316,402-403,417-418,477-478,509-510,573-574,746-751,821-822,827-828,853-854,883-884,888-889,896-897
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5054b156c907ae21f2afdfdc000cdff6d4e52d55",
+  "prompts": {},
+  "sessions": {
+    "s_0027df92d602ea": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f25bb7a3-a113-4629-a6d8-1ccdb17df99e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mykhailo Bobrovskyi <mikhail.bobrovsky@gmail.com>"
+    }
+  }
+}
