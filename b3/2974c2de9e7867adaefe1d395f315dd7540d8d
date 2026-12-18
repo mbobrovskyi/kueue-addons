@@ -1,0 +1,75 @@
+hack/helm-chart-package.sh
+  s_0027df92d602ea::t_16e8f54b4c0767 1-94
+RELEASE.md
+  s_0027df92d602ea::t_26427e64f6de52 10-13,17-18
+  s_0027df92d602ea::t_4cd5cc8ae2b579 37-38,42-44,47-49
+  s_0027df92d602ea::t_66c2717c261929 1,3,5-9,14-16,19-36,39-41,45-46,50-52
+hack/tools/go.mod
+  s_0027df92d602ea::t_210dc4755ea492 7,52-53,56,62-63,100,104,121,142-143,173,179,203,213,297-298,310-311,314,317-319
+hack/releasing/promote_pull.sh
+  s_0027df92d602ea::t_bcc4de09b2ff44 1-81,84,98-124
+  s_0027df92d602ea::t_051b7e7090b476 82-83,85-97
+hack/releasing/create_release_tag.sh
+  s_0027df92d602ea::t_89eb3589b1ebd1 1-16,18-31,33-50,58-59,62-82
+  s_0027df92d602ea::t_5e491ec5a61e49 17,32
+  s_0027df92d602ea::t_d47471a77330eb 51-57,60-61
+Makefile
+  s_0027df92d602ea::t_a161bcfbf06fef 32-34,39,76,239-242,301-332
+  s_0027df92d602ea::t_d82b648b3afcca 333
+  s_0027df92d602ea::t_a193b1e7d297e3 334-337,339,344-351,353
+  s_0027df92d602ea::t_0714aa1435c543 338,340-343,352,354-356
+hack/releasing/sync-notes.sh
+  s_0027df92d602ea::t_ddeac715b1c860 90-91
+  s_0027df92d602ea::t_7a2ac495f3ddf1 1-42,70,72-74,76-81,83-89,92-106
+  s_0027df92d602ea::t_5db73fe40aca19 43-69,71,75
+  s_0027df92d602ea::t_5d80c9c90c668f 82
+.gitignore
+  s_0027df92d602ea::t_a161bcfbf06fef 5-6
+hack/releasing/create_draft_release.sh
+  s_0027df92d602ea::t_23fada80cd891a 1-79
+cloudbuild.yaml
+  s_0027df92d602ea::t_a161bcfbf06fef 14
+hack/releasing/publish_release.sh
+  s_0027df92d602ea::t_df7fea727ba72a 1-68
+.github/ISSUE_TEMPLATE/NEW_RELEASE.md
+  s_0027df92d602ea::t_3aa3702ef7a99b 13,24-25,27-29,31-34,36,38-39
+  s_a74110c569fd32::t_62601ee8f3355b 5
+  s_0027df92d602ea::t_5b6cccc8fbce43 16-23,26
+  s_0027df92d602ea::t_48dbdccfda9e74 1-4,6-10,12,14,45,47-54
+  s_a74110c569fd32::t_aa35624f2d53d2 11,15,30,35,37,40,44,46
+  s_0027df92d602ea::t_eefa74b0f3d574 41-43
+hack/releasing/wait_for_images.sh
+  s_0027df92d602ea::t_eee575a776307f 1-85
+hack/releasing/prepare_pull.sh
+  s_0027df92d602ea::t_be153547cb95dd 1-16,21-30,32,35,38,40,55-71,73-76,85-86,88-89,98-100,123-124,127,138-143,145-154
+  s_0027df92d602ea::t_f6239bd2dbf06c 17-20,31,33-34,36-37,39,41-54,72,77-84,87,90-97,101-122,125-126,128-137,144,155-172
+hack/releasing/common.sh
+  s_0027df92d602ea::t_4646dcea70c3e6 23-25
+  s_0027df92d602ea::t_454486234a12f1 1-22,26-96
+hack/tools/go.sum
+  s_0027df92d602ea::t_a9e17bad012484 69-72,79-82,95-98,185-186,205-206,251-252,286-287,315-316,402-403,417-418,477-478,509-510,573-574,746-751,821-822,827-828,853-854,883-884,888-889,896-897
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b32974c2de9e7867adaefe1d395f315dd7540d8d",
+  "prompts": {},
+  "sessions": {
+    "s_0027df92d602ea": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f25bb7a3-a113-4629-a6d8-1ccdb17df99e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    },
+    "s_a74110c569fd32": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0eee12b0-6278-4706-8e6d-9d0241792784",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
