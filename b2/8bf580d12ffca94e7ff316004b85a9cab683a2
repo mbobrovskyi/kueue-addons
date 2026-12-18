@@ -1,0 +1,66 @@
+hack/tools/go.mod
+  s_0027df92d602ea::t_210dc4755ea492 7,52-53,56,62-63,100,104,121,142-143,173,179,203,213,297-298,310-311,314,317-319
+RELEASE.md
+  s_0027df92d602ea::t_66c2717c261929 1,3,5-34,37-39,43-44,48-50
+  s_0027df92d602ea::t_4cd5cc8ae2b579 35-36,40-42,45-47
+hack/releasing/prepare_pull.sh
+  s_0027df92d602ea::t_be153547cb95dd 1-120
+hack/releasing/create_draft_release.sh
+  s_0027df92d602ea::t_23fada80cd891a 1-79
+hack/releasing/create_release_tag.sh
+  s_0027df92d602ea::t_89eb3589b1ebd1 1-77
+hack/releasing/publish_release.sh
+  s_0027df92d602ea::t_df7fea727ba72a 1-68
+hack/releasing/common.sh
+  s_0027df92d602ea::t_454486234a12f1 1-22,26-96
+  s_0027df92d602ea::t_4646dcea70c3e6 23-25
+hack/releasing/sync-notes.sh
+  s_0027df92d602ea::t_ddeac715b1c860 67-68
+  s_0027df92d602ea::t_7a2ac495f3ddf1 1-66,69-83
+Makefile
+  s_0027df92d602ea::t_0714aa1435c543 334-346
+  s_0027df92d602ea::t_a161bcfbf06fef 32-34,39,76,239-242,301-332
+  s_0027df92d602ea::t_d82b648b3afcca 333
+hack/helm-chart-package.sh
+  s_0027df92d602ea::t_16e8f54b4c0767 1-94
+hack/releasing/promote_pull.sh
+  s_0027df92d602ea::t_051b7e7090b476 82-83,85-97
+  s_0027df92d602ea::t_bcc4de09b2ff44 1-81,84,98-124
+hack/tools/go.sum
+  s_0027df92d602ea::t_a9e17bad012484 69-72,79-82,95-98,185-186,205-206,251-252,286-287,315-316,402-403,417-418,477-478,509-510,573-574,746-751,821-822,827-828,853-854,883-884,888-889,896-897
+.gitignore
+  s_0027df92d602ea::t_a161bcfbf06fef 5-6
+cloudbuild.yaml
+  s_0027df92d602ea::t_a161bcfbf06fef 14
+hack/releasing/wait_for_images.sh
+  s_0027df92d602ea::t_eee575a776307f 1-85
+.github/ISSUE_TEMPLATE/NEW_RELEASE.md
+  s_0027df92d602ea::t_3aa3702ef7a99b 13-15,19,21-26,28-31,33,35-36
+  s_0027df92d602ea::t_48dbdccfda9e74 1-4,6-10,12,16,39,41-48
+  s_a74110c569fd32::t_62601ee8f3355b 5
+  s_a74110c569fd32::t_aa35624f2d53d2 11,17-18,20,27,32,34,37-38,40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b28bf580d12ffca94e7ff316004b85a9cab683a2",
+  "prompts": {},
+  "sessions": {
+    "s_0027df92d602ea": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f25bb7a3-a113-4629-a6d8-1ccdb17df99e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    },
+    "s_a74110c569fd32": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0eee12b0-6278-4706-8e6d-9d0241792784",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
