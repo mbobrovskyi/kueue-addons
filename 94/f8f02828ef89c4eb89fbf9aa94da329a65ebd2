@@ -1,0 +1,29 @@
+.github/workflows/sync-dependabot.yaml
+  s_0027df92d602ea::t_29ea769896f4d4 3-5
+  s_0027df92d602ea::t_11fd91a34dbc22 20
+  s_0027df92d602ea::t_eff25adeac4083 1-2,6-19,21-41,44-80,82-90
+  s_0027df92d602ea::t_c87434d28263ff 42-43
+  s_0027df92d602ea::t_9f3a705d4fccee 81
+Makefile
+  s_0027df92d602ea::t_a84dfe20877bb9 158
+  s_0027df92d602ea::t_8ba3bde303ca51 193-200
+  s_0027df92d602ea::t_ce70fecb3dff8b 88-91
+  s_0027df92d602ea::t_67dd373e5b8a78 136-143,148
+  s_0027df92d602ea::t_40655c89d70b74 144-147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "94f8f02828ef89c4eb89fbf9aa94da329a65ebd2",
+  "prompts": {},
+  "sessions": {
+    "s_0027df92d602ea": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f25bb7a3-a113-4629-a6d8-1ccdb17df99e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
