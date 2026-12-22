@@ -1,0 +1,25 @@
+OWNERS_ALIASES
+  s_127192380d3fab::t_714e95064bd67f 12-13
+charts/kueue-priority-booster/OWNERS
+  s_127192380d3fab::t_195bd8bae8c635 1-4
+extensions/kueue-priority-booster/OWNERS
+  s_127192380d3fab::t_615ef73d160206 1-4
+test/integration/kueue-priority-booster/OWNERS
+  s_127192380d3fab::t_4815fa5bfcca8b 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ff373b9e8bbee7e93325b04c32d31b4291cfe881",
+  "prompts": {},
+  "sessions": {
+    "s_127192380d3fab": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8a7e8ace-952a-41bc-b11a-dfb3f0d71bf9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mykhailo Bobrovskyi <mikhail.bobrovsky@gmail.com>"
+    }
+  }
+}
