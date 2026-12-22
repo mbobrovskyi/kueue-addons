@@ -1,9 +1,9 @@
 Makefile
-  s_127192380d3fab::t_e3ffc1cca65e4b 32-34,80,282-285,346-359
+  s_127192380d3fab::t_e3ffc1cca65e4b 32-34,34,80,282-285,346-359,346-351,354-359
 cloudbuild.yaml
   s_127192380d3fab::t_198259fb65c13e 15
 hack/helm-chart-package.sh
-  s_127192380d3fab::t_271add24c7af68 1-95
+  s_127192380d3fab::t_271add24c7af68 1-95,1-35,37-50,51,53-95
 hack/tools/go.mod
   s_127192380d3fab::t_f884b6e0d3a9bd 7,105,203,213,298
 hack/tools/go.sum
