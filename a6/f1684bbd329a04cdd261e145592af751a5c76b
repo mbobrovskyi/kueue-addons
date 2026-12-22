@@ -1,0 +1,29 @@
+Makefile
+  s_127192380d3fab::t_e3ffc1cca65e4b 32,78,280-283,344-349,352-357
+  s_127192380d3fab::t_4f0b3ba07ad69d 350-351
+hack/tools/go.sum
+  s_127192380d3fab::t_472a6d8b6c8ca6 206-207,474-475,506-507,747-748
+cloudbuild.yaml
+  s_127192380d3fab::t_198259fb65c13e 15
+hack/helm-chart-package.sh
+  s_127192380d3fab::t_271add24c7af68 1-47,55,58-99
+  s_127192380d3fab::t_4f0b3ba07ad69d 48-54,56-57
+hack/tools/go.mod
+  s_127192380d3fab::t_f884b6e0d3a9bd 7,105,203,213,298
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a6f1684bbd329a04cdd261e145592af751a5c76b",
+  "prompts": {},
+  "sessions": {
+    "s_127192380d3fab": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8a7e8ace-952a-41bc-b11a-dfb3f0d71bf9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
