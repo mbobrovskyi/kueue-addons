@@ -1,0 +1,39 @@
+Makefile
+  s_127192380d3fab::t_a65066fdb62f98 28,340
+README.md
+  s_127192380d3fab::t_4ed3a1897d549e 39,42-45
+charts/kueue-populator/values.yaml
+  s_127192380d3fab::t_7a0255b5c318fd 5
+charts/kueue-priority-booster/values.yaml
+  s_127192380d3fab::t_a8d85c9a389c3f 3
+extensions/kueue-populator/README.md
+  s_127192380d3fab::t_3eff2f94ae1eaf 25
+extensions/kueue-populator/config/kustomization.yaml
+  s_127192380d3fab::t_291ca90d505930 11
+extensions/kueue-priority-booster/config/kustomization.yaml
+  s_127192380d3fab::t_9842db1ff92e8a 11
+test/helm/image_test.go
+  s_127192380d3fab::t_08b74d64b8c52e 94,103,111,121,131,140
+tools/debug/README.md
+  s_127192380d3fab::t_634e76be0932b4 6,21
+tools/importer/README.md
+  s_127192380d3fab::t_122a4802566206 208-209
+tools/importer/run-in-cluster/kustomization.yaml
+  s_127192380d3fab::t_6c6196d3a4b97a 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2f58033a0a82b807454413796550d352ad6686b0",
+  "prompts": {},
+  "sessions": {
+    "s_127192380d3fab": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8a7e8ace-952a-41bc-b11a-dfb3f0d71bf9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mykhailo Bobrovskyi <mikhail.bobrovsky@gmail.com>"
+    }
+  }
+}
