@@ -1,0 +1,19 @@
+cloudbuild.yaml
+  s_cf1d06a5d7d48f::t_fb1b7f2f138fe8 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "85ec89bf442443d461eeee6319ea5003d48e2ebf",
+  "prompts": {},
+  "sessions": {
+    "s_cf1d06a5d7d48f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5ca7732d-b286-49ba-807e-002b6ac4c594",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mykhailo Bobrovskyi <mikhail.bobrovsky@gmail.com>"
+    }
+  }
+}
