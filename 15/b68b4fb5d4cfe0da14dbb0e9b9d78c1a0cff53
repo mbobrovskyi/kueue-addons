@@ -1,0 +1,131 @@
+hack/helm-chart-package.sh
+  h_47cee5fa694435 3,28,40
+  s_7f62be35f35a3f::t_a6e0b3e51772cc 95-100
+  s_127192380d3fab::t_bf7a137201a0f5 45-49
+  s_127192380d3fab::t_4f0b3ba07ad69d 50-54,56-57
+  s_127192380d3fab::t_271add24c7af68 2,4-27,29-39,55,58-94,101-102
+  s_127192380d3fab::t_ffa9f00b084b2d 1
+  s_7f62be35f35a3f::t_5596310095b416 41-44
+hack/tools/go.sum
+  s_127192380d3fab::t_472a6d8b6c8ca6 206-207,474-475,506-507,747-748
+Makefile
+  s_127192380d3fab::t_e3ffc1cca65e4b 35,84,286-289,350-355,358-363
+  s_7f62be35f35a3f::t_f0d0cf14b34b7d 37
+  s_8981557710508a::t_ca90cc0a2ecc14 36
+  s_7f62be35f35a3f::t_62399080b1081f 357
+  s_127192380d3fab::t_4f0b3ba07ad69d 356
+  s_0027df92d602ea::t_cd4d39ce72ad2c 20-22
+  s_0027df92d602ea::t_a193b1e7d297e3 386-389,391,396-399,402-404,406
+  s_7f62be35f35a3f::t_a3205fc7b19f25 379-381,383-384
+  s_0027df92d602ea::t_d82b648b3afcca 385
+  s_0027df92d602ea::t_0714aa1435c543 390,392-395,405,407-409
+  s_0027df92d602ea::t_a161bcfbf06fef 42,173,364-377
+  s_0027df92d602ea::t_f626ec62929f88 400-401
+  s_127192380d3fab::t_4001b7a4b91ec6 378,382
+cloudbuild.yaml
+  s_127192380d3fab::t_198259fb65c13e 15
+hack/tools/go.mod
+  s_127192380d3fab::t_f884b6e0d3a9bd 7,105,203,213,298
+hack/releasing/sync-notes.sh
+  s_0027df92d602ea::t_5d80c9c90c668f 82
+  s_0027df92d602ea::t_5db73fe40aca19 43-69,71,75
+  s_0027df92d602ea::t_ddeac715b1c860 90-91
+  s_0027df92d602ea::t_7a2ac495f3ddf1 1-42,70,72-74,76-81,83-89,92-106
+extensions/kueue-populator/README.md
+  s_127192380d3fab::t_8ae0c7549e1410 43
+charts/kueue-populator/README.md
+  s_127192380d3fab::t_1fceee07f4c5a4 36,110,123
+hack/releasing/promote_pull.sh
+  s_0027df92d602ea::t_bcc4de09b2ff44 1-75,79-83,86,100-126
+  s_127192380d3fab::t_437b621ddee1b0 76-78
+  s_0027df92d602ea::t_051b7e7090b476 84-85,87-99
+hack/releasing/ci_pull.sh
+  s_0027df92d602ea::t_fba6bce096486e 1-140
+hack/releasing/publish_release.sh
+  s_0027df92d602ea::t_df7fea727ba72a 1-68
+.gitignore
+  s_0027df92d602ea::t_a161bcfbf06fef 5-6
+hack/releasing/wait_for_images.sh
+  s_0027df92d602ea::t_eee575a776307f 1-43,45-85
+  s_0027df92d602ea::t_bd0a87724a6305 44
+hack/releasing/common.sh
+  s_127192380d3fab::t_cd0755b0c49630 32-39
+  s_0027df92d602ea::t_4646dcea70c3e6 23-25
+  s_0027df92d602ea::t_b0ad1f164a1661 104-106
+  s_0027df92d602ea::t_454486234a12f1 1-22,26-31,40-103,107
+hack/releasing/create_draft_release.sh
+  s_0027df92d602ea::t_23fada80cd891a 1-79
+hack/releasing/prepare_pull.sh
+  s_0027df92d602ea::t_f6239bd2dbf06c 17-20,31,33-34,36-37,39,41-44,46-54,72,77-84,87,90-97,101-122,125-126,128-137,144,155-163,165-172
+  s_0027df92d602ea::t_0a9e382d6dfa95 164
+  s_0027df92d602ea::t_8f596c6537f39b 45
+  s_0027df92d602ea::t_be153547cb95dd 1-16,21-30,32,35,38,40,55-71,73-76,85-86,88-89,98-100,123-124,127,138-143,145-154
+.github/ISSUE_TEMPLATE/NEW_RELEASE.md
+  s_0027df92d602ea::t_3aa3702ef7a99b 13,27-28,30-32,34-37,39,41-42
+  s_0027df92d602ea::t_eefa74b0f3d574 44-46
+  s_127192380d3fab::t_f34541fb2b8afb 16,21
+  s_0027df92d602ea::t_48dbdccfda9e74 1-4,6-10,12,14,48,50-57
+  s_a74110c569fd32::t_aa35624f2d53d2 11,15,33,38,40,43,47,49
+  s_0027df92d602ea::t_5b6cccc8fbce43 17-20,24-26,29
+  s_0027df92d602ea::t_9e927565dba34c 22-23
+  s_a74110c569fd32::t_62601ee8f3355b 5
+hack/releasing/create_release_tag.sh
+  s_0027df92d602ea::t_5e491ec5a61e49 17,32
+  s_0027df92d602ea::t_a73a7e4d5f8d21 78-79
+  s_0027df92d602ea::t_89eb3589b1ebd1 1-16,18-31,33-42,63-69,77,81-101
+  s_127192380d3fab::t_71693b4fa5f6a6 43-62
+  s_0027df92d602ea::t_d47471a77330eb 70-76,80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "15b68b4fb5d4cfe0da14dbb0e9b9d78c1a0cff53",
+  "prompts": {},
+  "humans": {
+    "h_47cee5fa694435": {
+      "author": "Mykhailo Bobrovskyi <mikhail.bobrovsky@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_0027df92d602ea": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f25bb7a3-a113-4629-a6d8-1ccdb17df99e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    },
+    "s_127192380d3fab": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8a7e8ace-952a-41bc-b11a-dfb3f0d71bf9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    },
+    "s_7f62be35f35a3f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "101a9a1d-7069-4bce-a7b2-a91281c47c32",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    },
+    "s_8981557710508a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6cafbb48-3967-43b8-9da7-d177fa5ffbdf",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mykhailo Bobrovskyi <mikhail.bobrovsky@gmail.com>"
+    },
+    "s_a74110c569fd32": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0eee12b0-6278-4706-8e6d-9d0241792784",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
