@@ -1,0 +1,19 @@
+RELEASE.md
+  s_127192380d3fab::t_4168575eb09e62 1,3-5,7-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fb68f13c968aa0e5a571cb9fe9cd55c08bf581ee",
+  "prompts": {},
+  "sessions": {
+    "s_127192380d3fab": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8a7e8ace-952a-41bc-b11a-dfb3f0d71bf9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
