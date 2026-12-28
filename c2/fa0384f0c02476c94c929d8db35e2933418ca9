@@ -1,0 +1,21 @@
+.github/ISSUE_TEMPLATE/NEW_RELEASE.md
+  s_a45cfe267d5dc3::t_9f12f720dcb4d5 48-50
+hack/releasing/milestone_pull.sh
+  s_a45cfe267d5dc3::t_7be96751e1194a 1-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c2fa0384f0c02476c94c929d8db35e2933418ca9",
+  "prompts": {},
+  "sessions": {
+    "s_a45cfe267d5dc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "392a900a-c617-4396-a9ce-0c47d5caf602",
+        "model": "unknown"
+      },
+      "human_author": "Mykhailo Bobrovskyi <mikhail.bobrovsky@gmail.com>"
+    }
+  }
+}
