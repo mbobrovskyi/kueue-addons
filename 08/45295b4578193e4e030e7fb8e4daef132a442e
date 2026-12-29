@@ -1,0 +1,43 @@
+.github/workflows/openvex.yaml
+  s_a45cfe267d5dc3::t_0491634000f0b9 1-27
+.github/actions/generate-sbom/action.yml
+  s_a45cfe267d5dc3::t_e7626df352a15f 1-35
+.github/workflows/sbom.yaml
+  s_a45cfe267d5dc3::t_a60bd5b0d0afc7 1-28
+.github/actions/generate-openvex/action.yml
+  s_a45cfe267d5dc3::t_268c874ccc78fc 1-22
+SECURITY-INSIGHTS.yaml
+  s_a45cfe267d5dc3::t_00cab889880cf7 1-57
+.dockerignore
+  s_a45cfe267d5dc3::t_1d11d54b769127 3
+.github/ISSUE_TEMPLATE/NEW_RELEASE.md
+  s_a45cfe267d5dc3::t_1e441bfc2c8e7c 33,38-39
+.openvex/templates/README.md
+  s_a45cfe267d5dc3::t_0e6ac4790d4a82 1-26
+.openvex/templates/main.openvex.json
+  s_a45cfe267d5dc3::t_b784896171798e 1-8
+Makefile
+  s_a45cfe267d5dc3::t_a1bb5bda7da356 408-421
+OWNERS
+  s_a45cfe267d5dc3::t_75bddeaf76f65b 34-37
+hack/releasing/create_draft_release.sh
+  s_a45cfe267d5dc3::t_630c4e3f3e9bbe 18-21,80-84
+hack/releasing/prepare_pull.sh
+  s_a45cfe267d5dc3::t_0dd78acfa9b0cd 123-130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0845295b4578193e4e030e7fb8e4daef132a442e",
+  "prompts": {},
+  "sessions": {
+    "s_a45cfe267d5dc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "392a900a-c617-4396-a9ce-0c47d5caf602",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mykhailo Bobrovskyi <mikhail.bobrovsky@gmail.com>"
+    }
+  }
+}
